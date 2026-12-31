@@ -1,2 +1,5 @@
-# cabalaflavo-descargas
-Descargas de CabalaFlavo
+# CabalaFlavo
+
+Instaladores de CabalaFlavo para Windows y Linux. Descárgalos desde <https://familiaflavo.com/cabalaflavo/>.
+
+Soporte: soporte@familiaflavo.com
